@@ -1,0 +1,258 @@
+[
+ {
+  "id": 3166,
+  "name": "Firehouse No. 2 and shack",
+  "o": [
+   -5387.64,
+   1215.34
+  ]
+ },
+ {
+  "id": 1186,
+  "name": "Placer County Courthouse",
+  "o": [
+   -5235.61,
+   1144.19
+  ]
+ },
+ {
+  "id": 1079,
+  "name": "Auburn Ale House (American Block)",
+  "o": [
+   -5359.28,
+   1283.89
+  ]
+ },
+ {
+  "id": 2288,
+  "name": "Post Office Block, Lincoln Way / Washington St island",
+  "o": [
+   -5359.6,
+   1235.92
+  ]
+ },
+ {
+  "id": 6626,
+  "name": "Mercantile Building and stucco block, Sacramento St west side",
+  "o": [
+   -5346.89,
+   1324.83
+  ]
+ },
+ {
+  "id": 1181,
+  "name": "107 Sacramento St, stucco shop with striped awning",
+  "o": [
+   -5307.8,
+   1248.92
+  ]
+ },
+ {
+  "id": 1180,
+  "name": "white stucco two-storey, Sacramento St",
+  "o": [
+   -5310.01,
+   1254.6
+  ]
+ },
+ {
+  "id": 1179,
+  "name": "Gold Rush Plaza, 111 Sacramento St",
+  "o": [
+   -5305.26,
+   1265.72
+  ]
+ },
+ {
+  "id": 1177,
+  "name": "cream clapboard gable front, Sacramento St",
+  "o": [
+   -5315.21,
+   1276.7
+  ]
+ },
+ {
+  "id": 1178,
+  "name": "cream clapboard, south half",
+  "o": [
+   -5314.54,
+   1282.86
+  ]
+ },
+ {
+  "id": 1176,
+  "name": "brick shop with flat canopy, 147 Sacramento St",
+  "o": [
+   -5312.22,
+   1292.11
+  ]
+ },
+ {
+  "id": 1175,
+  "name": "brick shop, south half",
+  "o": [
+   -5311.55,
+   1297.33
+  ]
+ },
+ {
+  "id": 1174,
+  "name": "old brick with red awnings, 157 Sacramento St",
+  "o": [
+   -5311.73,
+   1306.37
+  ]
+ },
+ {
+  "id": 1173,
+  "name": "old brick, south half",
+  "o": [
+   -5311.0,
+   1312.3
+  ]
+ },
+ {
+  "id": 1172,
+  "name": "brick two-storey with balcony, Sacramento St",
+  "o": [
+   -5307.51,
+   1321.18
+  ]
+ },
+ {
+  "id": 1171,
+  "name": "brick two-storey, south half",
+  "o": [
+   -5306.67,
+   1327.79
+  ]
+ },
+ {
+  "id": 3627,
+  "name": "Lincoln Way row: white block front and red brick club",
+  "o": [
+   -5324.6,
+   1213.31
+  ]
+ },
+ {
+  "id": 7492,
+  "name": "1590 Lincoln Way corner and Commercial St row",
+  "o": [
+   -5343.77,
+   1190.17
+  ]
+ },
+ {
+  "id": 1198,
+  "name": "Washington St west side, stepped front",
+  "o": [
+   -5421.31,
+   1242.38
+  ]
+ },
+ {
+  "id": 1199,
+  "name": "Washington St west side, shop row",
+  "o": [
+   -5404.37,
+   1258.5
+  ]
+ },
+ {
+  "id": 3518,
+  "name": "Lincoln Way / Commercial St island, north",
+  "o": [
+   -5375.59,
+   1165.36
+  ]
+ },
+ {
+  "id": 3591,
+  "name": "Lincoln Way / Commercial St island, south",
+  "o": [
+   -5388.07,
+   1174.91
+  ]
+ },
+ {
+  "id": 512,
+  "name": "Firehouse No. 1",
+  "o": [
+   -4349.79,
+   356.08
+  ]
+ },
+ {
+  "id": null,
+  "name": "Empire Livery Stable and tan gable front, Washington St (missing from buildings.json)",
+  "o": [
+   -5371.7,
+   1268.0
+  ]
+ },
+ {
+  "id": 1127,
+  "name": "State Theatre",
+  "o": [
+   -4769.07,
+   954.36
+  ]
+ },
+ {
+  "id": 1157,
+  "name": "Mission-style shops, High St",
+  "o": [
+   -4666.16,
+   795.2
+  ]
+ },
+ {
+  "id": 1158,
+  "name": "Koffee Kup, High St",
+  "o": [
+   -4656.59,
+   786.12
+  ]
+ },
+ {
+  "id": 1159,
+  "name": "Arcaded corner building, High St",
+  "o": [
+   -4652.56,
+   777.99
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Cool shop row and general store",
+  "o": [
+   23.16,
+   2003.46
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Cool shop row, Rosie's",
+  "o": [
+   -26.07,
+   1924.32
+  ]
+ },
+ {
+  "id": 8320,
+  "name": "Cool red shops on the hill",
+  "o": [
+   133.43,
+   1949.8
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Cool red-roofed house",
+  "o": [
+   166.5,
+   2111.3
+  ]
+ }
+]
